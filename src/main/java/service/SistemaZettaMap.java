@@ -1,4 +1,4 @@
 package service;
 
-public interface SistemaZettaMap {
+public class SistemaZettaMap {
 }
