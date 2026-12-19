@@ -20,6 +20,7 @@ public class Produto {
         this.descricaoProduto = descricaoProduto;
         this.idProduto = idProduto;
         this.precoProduto = precoProduto;
+        this.statusProduto = statusProduto;
     }
 
     public String getNomeProduto() {
